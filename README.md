@@ -1,6 +1,6 @@
-# 🍝 Philosophers
+# Philosophers
 
-Philosophers is a **concurrency project** from the [42 School](https://42.fr) curriculum.  
+Philosophers is a **concurrency project**   
 The goal is to solve the classic **Dining Philosophers Problem** using threads and synchronization mechanisms.  
 
 This project emphasizes:
@@ -11,7 +11,7 @@ This project emphasizes:
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 - [Features](#-features)
 - [Technical Details](#-technical-details)
 - [Installation & Usage](#-installation--usage)
@@ -22,7 +22,7 @@ This project emphasizes:
 
 ---
 
-## 🚀 Features
+## Features
 
 - Multiple philosophers sitting around a table.  
 - Each philosopher alternates between **eating**, **thinking**, and **sleeping**.  
@@ -35,7 +35,7 @@ This project emphasizes:
 
 ---
 
-## ⚙️ Technical Details
+## Technical Details
 
 ### System Concepts
 - **Threads**: Each philosopher runs in its own thread using `pthread_create`.  
@@ -52,9 +52,9 @@ This project emphasizes:
 
 ---
 
-## 🛠️ Installation & Usage
+## Installation & Usage
 
 ### Clone the repository
 ```bash
 git clone https://github.com/achnouri/Philosophers.git
-
+```
